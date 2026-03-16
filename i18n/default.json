@@ -1,0 +1,10 @@
+{
+    "config.ActivationKey.name": "Activation Key",
+    "config.ActivationKey.tooltip": "The keyboard key to activate AI dialogue (default: ` key)",
+    "config.ServerUrl.name": "AI Server URL", 
+    "config.ServerUrl.tooltip": "The URL of your AI server (default: http://localhost:8000)",
+    "config.CooldownSeconds.name": "Cooldown Seconds",
+    "config.CooldownSeconds.tooltip": "Seconds to wait between AI dialogue requests",
+    "config.EnableDebug.name": "Enable Debug",
+    "config.EnableDebug.tooltip": "Show debug messages in the console"
+}

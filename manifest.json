@@ -1,0 +1,20 @@
+{
+    "Name": "AI Dialogue Mod",
+    "Author": "Mr4Jachi",
+    "Version": "1.0.0",
+    "Description": "Adds AI-generated dialogue to NPCs using the ` key",
+    "UniqueID": "Mr4Jachi.AIDialogueMod",
+    "EntryDll": "AI_Dialogue_Mod.dll",
+    "MinimumApiVersion": "3.18.0",
+    "UpdateKeys": [],
+    "Dependencies": [
+        {
+            "UniqueID": "FlashShifter.StardewValleyExpandedCP",
+            "IsRequired": false
+        },
+        {
+            "UniqueID": "Rafseazz.RidgesideVillage",
+            "IsRequired": false
+        }
+    ]
+}

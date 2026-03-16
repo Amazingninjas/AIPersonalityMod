@@ -1,0 +1,13 @@
+# Build outputs
+bin/
+obj/
+
+# Compiled binaries
+*.dll
+*.exe
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.user
